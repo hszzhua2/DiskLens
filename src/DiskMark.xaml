@@ -1,0 +1,59 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <DrawingImage x:Key="DiskMark">
+  <DrawingImage.Drawing>
+   <DrawingGroup>
+    <GeometryDrawing Brush="Transparent" Geometry="M0 0 H64 V64 H0 Z"/>
+    <GeometryDrawing Brush="#05162F" Geometry="M3 15 L29 2 Q32 .4 35 2 L61 15 Q63 16 63 19 L63 45 Q63 48 60 49.5 L35 62 Q32 63.6 29 62 L4 49.5 Q1 48 1 45 L1 19 Q1 16 3 15 Z"/>
+    <GeometryDrawing Geometry="M3 37 L32 51.5 L61 37 V45 Q61 46.6 59 47.6 L34 60.1 Q32 61.2 30 60.1 L5 47.6 Q3 46.6 3 45 Z">
+     <GeometryDrawing.Brush>
+      <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+       <GradientStop Color="{DynamicResource MarkLower}" Offset="0"/>
+       <GradientStop Color="{DynamicResource MarkEdge}" Offset=".5"/>
+       <GradientStop Color="{DynamicResource MarkLower}" Offset=".501"/>
+       <GradientStop Color="{DynamicResource MarkMiddle}" Offset="1"/>
+      </LinearGradientBrush>
+     </GeometryDrawing.Brush>
+    </GeometryDrawing>
+    <GeometryDrawing Geometry="M3 24 L32 38.5 L61 24 V33 L32 47.5 L3 33 Z">
+     <GeometryDrawing.Brush>
+      <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+       <GradientStop Color="{DynamicResource MarkMiddle}" Offset="0"/>
+       <GradientStop Color="{DynamicResource MarkLower}" Offset=".5"/>
+       <GradientStop Color="{DynamicResource MarkMiddle}" Offset=".501"/>
+       <GradientStop Color="{DynamicResource MarkTop}" Offset="1"/>
+      </LinearGradientBrush>
+     </GeometryDrawing.Brush>
+    </GeometryDrawing>
+    <GeometryDrawing Geometry="M4.5 16.5 L30 3.75 Q32 2.7 34 3.75 L59.5 16.5 Q62.6 18.1 59.5 19.7 L34 32.45 Q32 33.5 30 32.45 L4.5 19.7 Q1.4 18.1 4.5 16.5 Z">
+     <GeometryDrawing.Brush>
+      <LinearGradientBrush StartPoint=".3,0" EndPoint=".7,1">
+       <GradientStop Color="{DynamicResource MarkIce}" Offset="0"/>
+       <GradientStop Color="{DynamicResource MarkTop}" Offset=".53"/>
+       <GradientStop Color="{DynamicResource MarkMiddle}" Offset="1"/>
+      </LinearGradientBrush>
+     </GeometryDrawing.Brush>
+    </GeometryDrawing>
+    <GeometryDrawing Brush="#05162F"><GeometryDrawing.Geometry><EllipseGeometry Center="32,18.2" RadiusX="13.9" RadiusY="7.4"/></GeometryDrawing.Geometry></GeometryDrawing>
+    <GeometryDrawing Brush="{DynamicResource MarkIceBrush}"><GeometryDrawing.Geometry><EllipseGeometry Center="32,18.2" RadiusX="5" RadiusY="2.73"/></GeometryDrawing.Geometry></GeometryDrawing>
+    <GeometryDrawing Brush="#05162F" Geometry="M44 45.5 L59 38 L59 46 L44 53.5 Z"/>
+    <GeometryDrawing Brush="{DynamicResource MarkSignal}" Geometry="M46 46.5 L57 41 V45.5 L46 51 Z"/>
+   </DrawingGroup>
+  </DrawingImage.Drawing>
+ </DrawingImage>
+ <!-- A separate pixel-aligned silhouette keeps the platter and the two gaps legible at 16 px. -->
+ <DrawingImage x:Key="MiniMark">
+  <DrawingImage.Drawing>
+   <DrawingGroup>
+    <GeometryDrawing Brush="#05162F" Geometry="M0 4 L8 0 L16 4 V12 L8 16 L0 12 Z"/>
+    <GeometryDrawing Brush="#3689FF" Geometry="M1 9.3 L8 12.8 L15 9.3 V11.6 L8 15.1 L1 11.6 Z"/>
+    <GeometryDrawing Brush="#13CFFF" Geometry="M1 6 L8 9.5 L15 6 V8.1 L8 11.6 L1 8.1 Z"/>
+    <GeometryDrawing Brush="#75F9FF" Geometry="M.7 4.5 L8 .85 L15.3 4.5 L8 8.15 Z"/>
+    <GeometryDrawing Brush="#041530"><GeometryDrawing.Geometry><EllipseGeometry Center="8,4.5" RadiusX="3.4" RadiusY="1.85"/></GeometryDrawing.Geometry></GeometryDrawing>
+    <GeometryDrawing Brush="#E6FFFF" Geometry="M7 4 H9 V5 H7 Z"/>
+    <GeometryDrawing Brush="#05162F" Geometry="M10.6 11 L15 8.8 V12 L10.6 14.2 Z"/>
+    <GeometryDrawing Brush="#FF4766" Geometry="M11 11.5 L14.5 9.75 V11.55 L11 13.3 Z"/>
+   </DrawingGroup>
+  </DrawingImage.Drawing>
+ </DrawingImage>
+</ResourceDictionary>

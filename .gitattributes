@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.ico binary
+*.png binary
+*.pdf binary
+*.xlsx binary
+*.docx binary
+*.pptx binary
+*.ps1 text eol=lf
+examples/**/*.md -text whitespace=cr-at-eol
